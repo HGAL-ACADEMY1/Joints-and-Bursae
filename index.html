@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HGAL Academy - Joints and Bursae</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Scrollbar for Webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #121212; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555; 
+        }
+
+        /* Base Body Settings */
+        body {
+            font-family: 'Merriweather', serif;
+            background: linear-gradient(180deg, #1a1b1e 0%, #121212 100%);
+            color: #E2E8F0; /* High contrast off-white */
+            margin: 0;
+            overflow-x: hidden;
+            line-height: 1.8;
+        }
+
+        /* Typography sizing per request */
+        .lecture-text {
+            font-size: 26px; /* Explicit request */
+        }
+        
+        @media (max-width: 768px) {
+            .lecture-text {
+                font-size: 20px; /* Slightly smaller for mobile readability */
+                line-height: 1.6;
+            }
+        }
+
+        /* Scroll Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 50;
+        }
+        #progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Highlight classes */
+        .highlight {
+            color: #60A5FA; /* Soft Blue */
+            font-weight: 700;
+        }
+        .term {
+            color: #FBBF24; /* Soft Amber */
+            font-weight: 700;
+            border-bottom: 1px dotted #FBBF24;
+        }
+        .note {
+            color: #A7F3D0; /* Soft Green */
+            font-style: italic;
+        }
+        .warning {
+            color: #F87171; /* Soft Red */
+        }
+
+        /* Button Animation */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.4); transform: scale(1); }
+            70% { box-shadow: 0 0 0 15px rgba(96, 165, 250, 0); transform: scale(1.05); }
+            100% { box-shadow: 0 0 0 0 rgba(96, 165, 250, 0); transform: scale(1); }
+        }
+        .vip-btn {
+            animation: pulse-glow 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen pb-20">
+
+    <!-- Scroll Progress -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto px-6 pt-12">
+
+        <!-- Logo Section -->
+        <div class="flex justify-center mb-12 reveal">
+            <!-- Sizing constrained via CSS for display, but source is high quality -->
+            <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" class="w-48 md:w-64 object-contain drop-shadow-2xl">
+        </div>
+
+        <!-- Lecture Content -->
+        <div class="lecture-text space-y-8">
+
+            <p class="reveal">👋 Welcome to this lecture! Right now, we shall dive into the fascinating world of <span class="highlight">Joints and Bursae</span>. </p>
+
+            <p class="reveal">Imagine your body is like a complex machine or a robot 🤖. For that robot to move, dance, or run, its rigid parts needs to be connected in a way that allows flexibility. That is exactly what we are exploring today.</p>
+
+            <p class="reveal">So, let's start with the basics. What exactly is a <span class="term">Joint</span>?</p>
+
+            <p class="reveal">Simply put, a joint (also called an articulation) is the meeting point—the junction—where two or more bones or cartilages connect. 🦴🤝🦴</p>
+
+            <p class="reveal">Think of it as a device designed to permit movement in our hard, rigid skeleton. Without joints, we would be like statues—completely stiff! However, joints have a tricky job. They have to keep a perfect balance between three things:</p>
+            
+            <p class="reveal pl-4 border-l-2 border-gray-700">
+                1. <span class="highlight">Movement</span> 🏃<br>
+                2. <span class="highlight">Stability</span> 🧘<br>
+                3. <span class="highlight">Strength</span> 💪
+            </p>
+
+            <p class="reveal">Here is the interesting part: usually, you can't have 100% of everything. Often, <span class="note">stability is sacrificed for movement</span>, or vice versa.</p>
+
+            <p class="reveal">Let me give you a clear example. Think about your <span class="highlight">Shoulder Joint</span> versus your <span class="highlight">Hip Joint</span>. Both are "ball and socket" joints, looking somewhat similar.</p>
+
+            <p class="reveal">👉 The <strong>Shoulder</strong> is very mobile (you can swing your arm in circles!), but it is less stable (it dislocates easier).<br>
+            👉 The <strong>Hip</strong> is very stable (it has to carry your weight!), but it is less mobile than the shoulder.</p>
+
+            <p class="reveal">But wait! 🛑 Not all joints move. Some are called <span class="term">Immovable Joints</span>. You might wonder, "Why have a joint if it doesn't move?"</p>
+
+            <p class="reveal">Great question! These joints are primarily there for <strong>growth</strong>. They also allow for "moulding" during childbirth—helping the baby's head fit through the birth canal. 👶</p>
+
+            <p class="reveal">Fun fact: Did you know a child has <em>more</em> joints than an adult? 🤯</p>
+
+            <p class="reveal">As a child grows, some bones fuse (join) together. For example:<br>
+            🔹 The Ischium, Ilium, and Pubis fuse to form the single <span class="highlight">Hip Bone</span>.<br>
+            🔹 The two halves of an infant's frontal bone fuse together.<br>
+            🔹 Five sacral vertebrae fuse to become one <span class="highlight">Sacrum</span>.<br>
+            🔹 Four coccygeal vertebrae fuse to become one <span class="highlight">Coccyx</span>.</p>
+
+            <p class="reveal">Before we go deeper, let's learn the language of joints. 🗣️ Here are some basic terms you need to know:</p>
+
+            <p class="reveal">🔸 <span class="term">Male Surface</span>: This is an articulating surface that is larger and always <strong>convex</strong> (bulging out) in all directions.</p>
+
+            <p class="reveal">🔸 <span class="term">Female Surface</span>: This surface is smaller and <strong>concave</strong> (caving in) in all directions.</p>
+
+            <p class="reveal">🔸 <span class="term">Simple Joint</span>: A joint with just two surfaces (one male, one female).</p>
+
+            <p class="reveal">🔸 <span class="term">Compound Joint</span>: A joint possessing <em>more</em> than two articulating surfaces.</p>
+
+            <p class="reveal">Okay, let’s now move on to <span class="highlight">Degrees of Freedom</span>. This just means the number of axes (directions) a bone can move in.</p>
+
+            <p class="reveal">1️⃣ <span class="highlight">Uni-axial movement:</span> Movement is limited to one axis only (1 degree of freedom). Like a door hinge.<br>
+            2️⃣ <span class="highlight">Bi-axial movement:</span> Movement happens on two axes (2 degrees of freedom).<br>
+            3️⃣ <span class="highlight">Multi-axial movement:</span> Movement happens on three axes, including intermediate positions.</p>
+
+            <p class="reveal">Now that we understand the axes, let's talk about the specific <span class="highlight">Movements of Joints</span>. Imagine you are doing a workout. What are your joints actually doing?</p>
+
+            <p class="reveal">First, we have <span class="term">Angular Movements</span> (where the angle between bones changes):</p>
+            <p class="reveal">🔹 <strong>Flexion:</strong> Bending. (Making the angle smaller).<br>
+            🔹 <strong>Extension:</strong> Straightening. (Making the angle larger).<br>
+            🔹 <strong>Adduction:</strong> Moving <em>towards</em> the midline of the body. (Adding to the body).<br>
+            🔹 <strong>Abduction:</strong> Moving <em>away</em> from the midline. (Like being abducted!).</p>
+
+            <p class="reveal">Then we have <strong>Circumduction</strong>. This is when a long bone moves to draw a cone shape in the air. 🍦</p>
+
+            <p class="reveal">Next up is <span class="term">Rotation</span>. This is when a bone moves around a longitudinal axis.</p>
+
+            <p class="reveal">We can get a bit more specific here:</p>
+            <p class="reveal">🧐 <strong>Adjunct Rotation:</strong> Independent rotation.<br>
+            🧐 <strong>Conjunct Rotation:</strong> Rotation that accompanies other movements automatically.</p>
+
+            <p class="reveal">Now, let's dive into some advanced mechanics! ⚙️</p>
+
+            <p class="reveal"><span class="term">Spin:</span> Simple rotation around the bone's stationary mechanical axis.</p>
+            <p class="reveal"><span class="term">Swing:</span> Any displacement of the bone <em>other than</em> spin. A swing can be "Pure" or "Impure" (if it has a little spin mixed in).</p>
+
+            <p class="reveal">There is also a concept called the <span class="term">Ovoid of Motion</span>. This is an imaginary surface that represents all the possible paths a point on the bone can take.</p>
+
+            <p class="reveal">Within this motion, we have:<br>
+            📍 <strong>Cardinal Swing:</strong> The shortest pathway the bone takes.<br>
+            📍 <strong>Arcuate Swing:</strong> The longest pathway the bone takes.</p>
+
+            <p class="reveal">And how does rotation affect spin? <br>
+            ➕ <strong>Co-spin:</strong> When adjunct rotation <em>adds</em> to the normal spin.<br>
+            ➖ <strong>Anti-spin:</strong> When adjunct rotation <em>cancels out</em> (nullifies) the normal spin.</p>
+
+            <p class="reveal">Before we classify the joints, let's briefly look at the <span class="highlight">Shapes of Articular Surfaces</span>.</p>
+            <p class="reveal">🥚 <strong>Ovoid:</strong> Can be a "Male ovoid" (convex) or "Female ovoid" (concave).<br>
+            🐎 <strong>Saddle Shaped:</strong> These are cool! They are convex in one plane but concave in the other (perpendicular) plane.</p>
+
+            <p class="reveal">At this point, it's important to consider how we organize all these joints. We call this the <span class="highlight">Classification of Joints</span>.</p>
+
+            <p class="reveal">We categorize them in three ways:<br>
+            1. <strong>Structural</strong> (What are they made of?)<br>
+            2. <strong>Functional</strong> (How much do they move?)<br>
+            3. <strong>Regional</strong> (Where are they located?)</p>
+
+            <p class="reveal">Let's look at the <span class="highlight">Structural Classification</span> first.</p>
+
+            <p class="reveal"><strong>1. Fibrous Joints</strong> 🧵<br>
+            Here, bones are joined by fibrous tissue. Because of this tough tissue, they barely move or don't move at all. We have subtypes here:</p>
+            
+            <p class="reveal">A) <span class="term">Sutures:</span> Found only in the skull. They are totally immovable. Depending on their shape, they can be Plane, Serrate, Denticulate, Squamous, Limbous, or Schindylesis.</p>
+
+            <p class="reveal">B) <span class="term">Syndesmosis:</span> Here, bones are connected by an interosseous ligament. A great example is the <strong>inferior tibiofibular joint</strong> (in your ankle area).</p>
+
+            <p class="reveal">C) <span class="term">Gomphosis:</span> Also known as "peg and socket" joints. Think of your <strong>teeth</strong> sitting in their sockets. 🦷</p>
+
+            <p class="reveal"><strong>2. Cartilaginous Joints</strong> 👃<br>
+            In these joints, a piece of cartilage holds the bones together.</p>
+
+            <p class="reveal">A) <span class="term">Primary Cartilaginous (Synchondrosis):</span> Bones are united by a plate of hyaline cartilage. These are strong and immovable. <br>
+            ⚠️ <em>Important Note:</em> These are temporary! After a certain age, the cartilage turns to bone. Example: The growth plate between the epiphysis and diaphysis of a growing long bone.</p>
+
+            <p class="reveal">B) <span class="term">Secondary Cartilaginous (Symphysis):</span> Also called fibro-cartilaginous joints. The bones are covered in hyaline cartilage but united by fibro-cartilage. <br>
+            These are permanent (they last your whole life!) and usually occur in the midline of the body. Examples: <strong>Symphysis Pubis</strong> and the <strong>Intervertebral joints</strong> (discs in your spine).</p>
+
+            <p class="reveal"><strong>3. Synovial Joints</strong> 💧<br>
+            These are the most evolved and the most mobile type of joints.</p>
+
+            <p class="reveal">Next, we’ll look at the <span class="highlight">Functional Classification</span> (based on movement).</p>
+
+            <p class="reveal">🛑 <strong>Synarthroses (Immovable):</strong> Fixed joints with no movement (like skull sutures).</p>
+            <p class="reveal">⚠️ <strong>Amphiarthroses (Partially Moveable):</strong> Slight movement is possible. A pad of cartilage acts as a shock absorber. Example: Intervertebral discs.</p>
+            <p class="reveal">🏃 <strong>Diarthroses (Freely Moveable):</strong> These correspond to the Synovial joints. They move freely, held together by elastic ligaments.</p>
+
+            <p class="reveal">Finally, let's wrap up with the <span class="highlight">Regional Classification</span>.</p>
+
+            <p class="reveal">💀 <strong>Skull Type:</strong> Joints of the skull (Immovable).</p>
+            <p class="reveal">🦴 <strong>Vertebral Type:</strong> Joints of the vertebral column (Slightly moveable).</p>
+            <p class="reveal">🦾 <strong>Limb Type:</strong> Joints of the upper and lower limbs (Freely moveable).</p>
+
+            <!-- START OF NEW CONTENT -->
+            <p class="reveal">Let's now dive deeper into the superstar of joints: the <span class="highlight">Synovial Joints</span>. 🌟</p>
+            
+            <p class="reveal">As I mentioned earlier, these are the most evolved and mobile type of joints in your body. But what makes them so special? Let's break down their characteristics:</p>
+
+            <p class="reveal pl-4 border-l-2 border-gray-700">
+                1. <strong>Hyaline Cartilage:</strong> The rubbing surfaces of the bones (articular surfaces) are covered with this special cartilage. It is "avascular" (no blood vessels), "non-nervous" (no nerves), and elastic. <br>
+                2. <strong>Lubrication:</strong> This cartilage is slippery because it's lubricated with synovial fluid—think of it like oil in an engine! 🛢️<br>
+                3. <strong>Joint Cavity:</strong> There is a space between the bones filled with this fluid. Sometimes, this space is divided by an articular disc called a <span class="term">meniscus</span>.<br>
+                4. <strong>Articular Capsule:</strong> The whole joint is wrapped in a fibrous capsule lined by a synovial membrane. This capsule is very sensitive to stretching (ouch!). 😖<br>
+                5. <strong>Synovial Membrane:</strong> This membrane lines everything <em>except</em> the cartilage. Its job? To secrete that slimy synovial fluid to feed the cartilage and keep things moving smoothly.
+            </p>
+
+            <p class="reveal">Now that we know what they are made of, let's look at the <span class="highlight">Types of Synovial Joints</span>. They come in various shapes to allow different movements.</p>
+
+            <p class="reveal">🟦 <span class="term">Plane Synovial Joints:</span><br>
+            Imagine two flat surfaces gliding over each other. These joints permit gliding movements in various directions. <br>
+            <em>Examples:</em> Intercarpal joints (wrist area), intertarsal joints, and joints between vertebrae.</p>
+
+            <p class="reveal">🚪 <span class="term">Hinge Joints:</span><br>
+            Think of a door hinge. The surfaces are pulley-shaped. They have strong ligaments on the sides to keep them stable. They only move in one plane (like opening and closing a door).<br>
+            <em>Examples:</em> Elbow joint, Ankle joint, Interphalangeal joints (fingers).</p>
+
+            <p class="reveal">💍 <span class="term">Pivot Joints:</span><br>
+            This involves a central bony pivot surrounded by a ring made of bone and ligament. Movement happens around a vertical axis.<br>
+            <em>Examples:</em> Superior and inferior radioulnar joints, and the median atlantoaxial joint (in your neck).</p>
+
+            <p class="reveal">🦵 <span class="term">Condylar (Bicondylar) Joints:</span><br>
+            Here, we have two distinct "condyles." A convex (male) surface fits into a concave (female) surface. They mainly allow movement around a transverse axis.<br>
+            <em>Example:</em> The Knee joint.</p>
+
+            <p class="reveal">🥚 <span class="term">Ellipsoid Joints:</span><br>
+            These have an oval convex surface fitting into an ellipsoid cup. They allow movement in two axes: Flexion/Extension and Adduction/Abduction. Combined, this creates circumduction, but they <em>cannot</em> rotate like a wheel.<br>
+            <em>Examples:</em> Wrist joint, Metacarpophalangeal joint, Atlanto-occipital joint.</p>
+
+            <p class="reveal">🤠 <span class="term">Saddle Joints:</span><br>
+            Picture a rider in a saddle. The surfaces are "reciprocally concavo-convex" (curved both ways). They move like ellipsoid joints but with a little extra independent rotation.<br>
+            <em>Examples:</em> First carpometacarpal joint (your thumb!), Sternoclavicular joint.</p>
+
+            <p class="reveal">⚽ <span class="term">Ball and Socket Joints:</span><br>
+            Also called "spheroidal" joints. A round ball fits into a cup. These are the freest of them all! They move in almost every direction: Flexion, Extension, Abduction, Adduction, Rotation, and Circumduction.<br>
+            <em>Examples:</em> Shoulder joint, Hip joint.</p>
+
+            <p class="reveal">Next, we’ll look at the <span class="highlight">Blood Supply of Synovial Joints</span>. 🩸</p>
+
+            <p class="reveal">How do these joints stay alive? Nearby arteries give off branches that form a network called a "peri-articular arterial plexus."</p>
+            <p class="reveal">These vessels pierce the capsule and form a loop called the <span class="term">Circulus Vasculosus</span>. This supplies the capsule, membrane, and epiphysis. <br>
+            <span class="note">Remember: The articular cartilage itself has no blood supply (avascular).</span></p>
+
+            <p class="reveal">Interestingly, once you stop growing (epiphyseal fusion), connections form between these vessels and the bone shaft. This helps prevent bone infections (osteomyelitis) in that area.</p>
+
+            <p class="reveal">And what about taking out the trash? 🗑️ That's the <span class="highlight">Lymphatic Drainage</span>. Lymphatics form a network in the membrane and drain along blood vessels to deep nodes.</p>
+
+            <p class="reveal">At this point, it’s important to consider the <span class="highlight">Stability of Synovial Joints</span>. What keeps them from falling apart? It comes down to three factors, in order of importance:</p>
+
+            <p class="reveal">1️⃣ <span class="term">Muscles:</span> The MVP! 🏆 The tone of muscles around the joint is the most indispensable factor. Without muscles, your knee and shoulder would be unstable, and your foot arches would collapse.</p>
+            <p class="reveal">2️⃣ <span class="term">Ligaments:</span> These prevent "over-movement" and guard against sudden stress. But be careful—if they stretch, they stay stretched (like an old rubber band). Elastic ligaments are a bit better at this.</p>
+            <p class="reveal">3️⃣ <span class="term">Bones:</span> These only really help stability in firm joints like the hip or ankle. In most other joints, bone shape plays a negligible role.</p>
+
+            <p class="reveal">Okay, let’s now move on to <span class="highlight">Bursae</span>. 👜</p>
+
+            <p class="reveal">"Bursa" is actually Latin for "purse." A bursa is a small fluid-filled sac lined by synovial membrane. Inside, it has viscous fluid that feels like raw egg white! 🥚</p>
+            <p class="reveal"><strong>Function:</strong> It acts as a cushion between bones and tendons/muscles. It reduces friction so you can move freely. You have them around almost every major joint.</p>
+
+            <p class="reveal">We have four types of Bursae:<br>
+            1. <strong>Adventitious</strong> (Non-native)<br>
+            2. <strong>Subcutaneous</strong><br>
+            3. <strong>Synovial</strong><br>
+            4. <strong>Sub-muscular</strong></p>
+            
+            <p class="reveal">The <span class="term">Adventitious Bursa</span> is unique because it's not normally there. It develops when a part of your body is subjected to repeated stress! Examples are "Student's elbow" or a "Bunion."</p>
+
+            <p class="reveal">⚠️ <strong>Clinical Note:</strong> If a bursa gets infected or irritated, it's called <span class="warning">Bursitis</span>. The general term for bursa disease is "Bursopathy."</p>
+
+            <p class="reveal">Finally, let's explore the <span class="highlight">Clinical Correlates</span>—what happens when things go wrong? 🏥</p>
+
+            <p class="reveal">🚨 <span class="term">Dislocation:</span> This is when joint surfaces lose contact <em>completely</em>. If they are only partially separated, we call it <strong>Subluxation</strong>. Dislocation is usually caused by trauma and results in pain, deformity, and loss of function.</p>
+
+            <p class="reveal">🤕 <span class="term">Sprain:</span> Severe pain caused by a ligament tear <em>without</em> dislocation or fracture. The tear causes fluid buildup (effusion) and great pain.</p>
+
+            <p class="reveal">🔥 <span class="term">Arthritis:</span> Inflammation of one or more joints. Common types include rheumatic, rheumatoid, osteoarthritis, and tuberculosis. The joint gets swollen and painful.</p>
+
+            <p class="reveal">👵 <span class="term">Osteoarthritis:</span> This represents the aging process. The cartilage in the center degenerates (fibrillation), and the edges grow too much (lips form). It's essentially "wear and tear."</p>
+
+            <p class="reveal">❄️ <span class="term">Weather Stiffness:</span> Ever feel stiff when it's cold? That's because synovial fluid gets thicker (more viscous) as temperature drops! Movement helps warm it up and lubricate the joint again.</p>
+
+            <p class="reveal">🧠 <span class="term">Neuropathic Joint:</span> This happens when the nerves to a joint are destroyed. The joint loses its reflexes and protection, leading to painless swelling and destruction. Causes include Leprosy and Tabes dorsalis.</p>
+
+            <p class="reveal">Let's clarify some terms:<br>
+            👉 <strong>Arthropathy:</strong> Any joint disorder.<br>
+            👉 <strong>Polyarticular:</strong> Involving <em>many</em> joints.<br>
+            👉 <strong>Monoarticular:</strong> Involving <em>one</em> joint.</p>
+
+            <p class="reveal">Diseases of other body systems (like nervous or vascular systems) can also affect your muscles and joints. For example, <span class="term">Pelvic Girdle Pain</span> in pregnancy is a complex issue involving nerves, muscle laxity, and body mechanics.</p>
+            <!-- END OF NEW CONTENT -->
+
+            <p class="reveal">That brings us to the end of this lecture on Joints! I hope you now have a solid understanding of how our bones connect and move.</p>
+
+            <div class="reveal mt-16 mb-20 pt-8 border-t border-gray-800">
+                <p class="text-yellow-400 font-bold text-xl mb-4">
+                    ✨ Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000).
+                </p>
+                <p class="mb-6">For more details click below 👇</p>
+                
+                <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="inline-block">
+                    <button class="vip-btn bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 px-10 rounded-full text-xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg border border-blue-400">
+                        Click Here 🚀
+                    </button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script for Animations and Scroll Progress -->
+    <script>
+        // Scroll Progress Bar Logic
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // Intersection Observer for Text Reveal "Pop" Effect
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Optional: Stop observing once revealed if you want it to happen only once
+                        // observer.unobserve(entry.target);
+                    } else {
+                        // Optional: Remove class to re-animate when scrolling back up
+                        // entry.target.classList.remove('active'); 
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+              </html>
